@@ -18,7 +18,6 @@
 I'm a high school senior who writes code mostly to fix my own annoyances. Checking Canvas every morning got old, so now a bot texts me my to-do list. I wanted a stock research tool that explained itself, so I built one. When I'm not at a keyboard I'm tutoring students for the SAT or reading about markets.
 
 ```yaml
-currently:   AP Computer Science A (Java), AP Calc AB, AP Physics C
 building:    AI agents and automations that cost nothing to run
 interests:   markets & financial modeling · automation · AI agents
 certified:   Bloomberg Market Concepts (BMC) · Peer SAT Math Tutor
