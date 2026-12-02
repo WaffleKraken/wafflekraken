@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/WaffleKraken">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=F5B83D&center=true&vCenter=true&width=620&lines=Building+AI+tools+that+run+for+%240;Full-stack+finance+platforms;Java+games+with+questionable+morals;Bots+that+text+me+my+homework" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=F5B83D&center=true&vCenter=true&width=620&lines=Building+AI+tools+that+run+for+%240;Full-stack+finance+platforms;Self-hosted+sites+that+deploy+themselves;Bots+that+text+me+my+homework" alt="Typing intro" />
   </a>
 </p>
 
@@ -47,13 +47,7 @@ also:        Eagle Scout · marketing intern at an AI ed-tech startup
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/WaffleKraken/compsci-choose-your-own-adventure">🎰 Choose Your Own Adventure</a></h3>
-      <p>A branching text adventure for AP CS A. You're broke, you owe the IRS, and you have to choose between getting a job or walking 50 miles to a casino. Includes chapters, bosses, minigames and multiple endings.</p>
-      <img src="https://img.shields.io/badge/Java-0B1E3F?style=flat-square&logo=openjdk&logoColor=F5B83D" />
-      <img src="https://img.shields.io/badge/OOP-0B1E3F?style=flat-square&logo=codeblocks&logoColor=F5B83D" />
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3><a href="https://wafflekraken.dev">🌐 wafflekraken.dev</a></h3>
       <p>My personal site. It's hand-written HTML and CSS with no build step, served from a self-hosted box that auto-deploys within a minute of every push to <code>main</code>.</p>
       <img src="https://img.shields.io/badge/HTML5-0B1E3F?style=flat-square&logo=html5&logoColor=F5B83D" />
