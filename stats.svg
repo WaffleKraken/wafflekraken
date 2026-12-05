@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="210" viewBox="0 0 470 210" role="img" aria-label="WaffleKraken&#x27;s GitHub stats">
+<style>
+  .t { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #F5B83D; }
+  .l { font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #E6EDF3; }
+  .v { font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #E6EDF3; }
+  .m { font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8B98A9; }
+  .row { opacity: 0; animation: in .5s ease-out forwards; }
+  @keyframes in { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .row { animation: none; opacity: 1; } }
+</style>
+<rect width="470" height="210" rx="10" fill="#0B1E3F"/>
+<text x="25" y="36" class="t">WaffleKraken&#x27;s GitHub stats</text>
+<g class="row" style="animation-delay:0ms"><text x="25" y="72" class="l" fill="#1FB6C1" style="fill:#1FB6C1">✦</text><text x="48" y="72" class="l">Contributions this year</text><text x="330" y="72" class="v" text-anchor="end">62</text></g>
+<g class="row" style="animation-delay:120ms"><text x="25" y="98" class="l" fill="#1FB6C1" style="fill:#1FB6C1">⌁</text><text x="48" y="98" class="l">Commits this year</text><text x="330" y="98" class="v" text-anchor="end">39</text></g>
+<g class="row" style="animation-delay:240ms"><text x="25" y="124" class="l" fill="#1FB6C1" style="fill:#1FB6C1">⇄</text><text x="48" y="124" class="l">Pull requests</text><text x="330" y="124" class="v" text-anchor="end">10</text></g>
+<g class="row" style="animation-delay:360ms"><text x="25" y="150" class="l" fill="#1FB6C1" style="fill:#1FB6C1">▣</text><text x="48" y="150" class="l">Repositories</text><text x="330" y="150" class="v" text-anchor="end">10</text></g>
+<g class="row" style="animation-delay:480ms"><text x="25" y="176" class="l" fill="#1FB6C1" style="fill:#1FB6C1">★</text><text x="48" y="176" class="l">Stars earned</text><text x="330" y="176" class="v" text-anchor="end">0</text></g><circle cx="405" cy="112" r="42" fill="none" stroke="#F5B83D" stroke-opacity=".2" stroke-width="7"/><circle cx="405" cy="112" r="42" fill="none" stroke="#F5B83D" stroke-width="7" stroke-linecap="round" stroke-dasharray="263.9" stroke-dashoffset="263.9" transform="rotate(-90 405 112)"><animate attributeName="stroke-dashoffset" to="0" dur="1.2s" fill="freeze"/></circle><text x="405" y="118" class="v" text-anchor="middle" style="font-size:20px">62</text><text x="405" y="178" class="m" text-anchor="middle">this year</text>
+</svg>
